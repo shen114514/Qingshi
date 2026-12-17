@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' version '8.3.2' }
+android {
+ namespace 'cn.qingshi.local'
+ compileSdk 34
+ defaultConfig {
+  applicationId 'cn.qingshi.local'
+  minSdk 30
+  targetSdk 34
+  versionCode 1
+  versionName '0.1.0'
+ }
+ packaging { jniLibs.useLegacyPackaging = true }
+}
+dependencies { implementation files('libs/tess.aar') }
